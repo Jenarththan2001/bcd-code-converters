@@ -1,0 +1,9 @@
+# Demo videos live on Google Drive, linked from the README
+videos/
+*.mp4
+*.MOV
+# Local-only material
+docs-private/
+# OS / editor
+.DS_Store
+Thumbs.db
